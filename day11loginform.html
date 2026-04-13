@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit=" return submitForm()">
+        <label for="">Name</label>
+        <br>
+        <input type="text" id = "username" >
+        <br>
+        <span style="color: violet;" id="message1"></span>
+         <br>
+         <label for="">Number</label>
+         <br>
+         <input type="number" id="usernumber" >
+         <br>
+         <span style="color: red;" id="message2"></span>
+         <br>
+         <label for="">Mail</label>
+         <br>
+        <input type="email" id="usermail" >
+         <br>
+         <span style="color: red;" id="message3"></span>
+         <br>
+         <input type="submit">
+ </form>
+</body>
+ 
+ <script>
+    function submitForm(){
+    let username = document.getElementById("username").value;
+    let usernumber = document.getElementById("usernumber").value;
+    let usermail = document.getElementById("usermail").value;
+    if(username==""){
+         document.getElementById("message1").innerHTML="Kindly enter the name"
+        return false;
+        }
+        else{
+            document.getElementById("message1").innerHTML=""
+        }
+        if(isNaN(usernumber))
+        if(usernumber==""){
+            document.getElementById("message2").innerHTML="Kindly enter the number";
+            return false;
+        }
+         else{
+            document.getElementById("message2").innerHTML=""
+        }
+         if(usermail==""){
+            document.getElementById("message3").innerHTML="Kindly enter the mail"
+            return false;
+        }
+        else{
+            document.getElementById("message3").innerHTML=""
+        }
+          alert("Form is submitted")
+        return true;
+        }
+    
+ </script>
+</html>

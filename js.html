@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    #Heading{
+        background-color: blueviolet;
+        text-align: center;
+        color: white;
+    }
+    #B1{
+        width: 100px;
+        background-color: rgb(81, 121, 213);
+        border-radius: 30px;
+    }
+     #B2{
+        width: 100px;
+        background-color: rgb(241, 29, 29);
+        border-radius: 30px;
+    }
+
+    </style>
+</head>
+<body>
+    <h1 id="Heading">Content</h1>
+    <button id="B1">Welcome</button>
+    <button id="B2">Bye</button>
+    
+</body>
+<script>
+ document.getElementById("B1").onclick =function(){
+    document.getElementById("Heading").innerHTML="Hello!!"
+ }
+ document.getElementById("B2").onclick =function(){
+    document.getElementById("Heading").innerHTML="SORRY"
+ }
+</script>
+</html>
